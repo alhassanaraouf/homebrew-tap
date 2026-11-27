@@ -1,6 +1,6 @@
 cask "notesfloat" do
-  version "0.5.1"
-  sha256 "6ecfc8cf10853bae73faf5105ab0e1755e378001052029019fc8d72f0187d5ee"
+  version "0.6.0"
+  sha256 "cfc451cd3a11cad2e709b5bfe80b22c8119e242ad8104c5bb67d0bac69bcb8b2"
 
   url "https://github.com/alhassanaraouf/NotesFloat/releases/download/v#{version}/NotesFloat-#{version}.dmg"
   name "NotesFloat"
