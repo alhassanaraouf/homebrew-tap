@@ -1,6 +1,6 @@
 cask "valkey" do
-  version "1.5"
-  sha256 "765f1e289fea44cf975ed33ec02ae0658ff48b49de04176b68fed1ce512a5635"
+  version "1.6"
+  sha256 "a47f2d570c3683319bff8f07414cabe780c5cae158341d4f2dbb71374aed7582"
 
   url "https://github.com/alhassanaraouf/Valkey.app/releases/download/app-v#{version}/Valkey.dmg"
   name "Valkey.app"
